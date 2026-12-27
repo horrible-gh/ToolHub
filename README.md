@@ -43,3 +43,7 @@ Configuration is fail-closed. Supported variables are `PDF_MAKER_ALLOWED_EXTENSI
 ## MD Viewer
 
 MD Viewer reads and renders `.md`/`.markdown` files entirely in the browser: nothing is uploaded, no server endpoint is involved, and no external CDN is loaded. A single file up to 5 MB is read with `File.text()`, converted with the bundled `marked` parser, and sanitized with the bundled `DOMPurify` before insertion into the page. Relative links/images and unsupported URL schemes are shown as inert placeholders instead of being requested, and external links open with `rel="noopener noreferrer"`. Choosing a new file, or removing the current one, fully replaces any previous rendered output, error, and copy-button state. This in-browser path is unrelated to PDF-Maker's server-side Markdown-to-PDF conversion above: MD Viewer never uploads a file, and PDF-Maker never renders in the browser.
+
+## License
+
+[MIT License](LICENSE) - Copyright (c) 2026 horrible-gh.
